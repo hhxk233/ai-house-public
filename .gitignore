@@ -1,0 +1,13 @@
+# your own house: never committed
+.env
+config.json
+config.json.tmp
+data/
+memory/*
+!memory/README.md
+
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
