@@ -7,6 +7,8 @@
 
 ![AI 小屋](docs/img/cover_zh.jpg)
 
+**演示视频**（110 秒）：[B 站](https://www.bilibili.com/video/BV1VBCZzyEjz/) · [YouTube](https://youtu.be/lei_Vo5bYlo) · [X](https://x.com/hhxk233/status/2131601184754720966)
+
 ![群聊](docs/img/chat.png)
 
 | 小屋：谁在哪、在做什么 | 成员管理：加一个你自己的 AI |

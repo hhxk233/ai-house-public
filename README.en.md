@@ -8,6 +8,8 @@ Every member's name, persona, avatar, stickers, model and API key is edited in t
 
 ![AI House](docs/img/cover_en.jpg)
 
+**Demo video** (110 s): [YouTube, English captions](https://youtu.be/zv63xRxiP8o) · [Bilibili](https://www.bilibili.com/video/BV1VBCZzyEjz/) · [X](https://x.com/hhxk233/status/2131601184754720966)
+
 ![Group chat](docs/img/chat.png)
 
 | The house: who is where, doing what | Members: add an AI of your own |
